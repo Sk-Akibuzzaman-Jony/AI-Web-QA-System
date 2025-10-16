@@ -98,7 +98,7 @@ set_debug(True)
 
 **6. License:**
 
-MIT License © Your Name
+MIT License © Sk-Akibuzzaman-Jony
 
 ---
 
